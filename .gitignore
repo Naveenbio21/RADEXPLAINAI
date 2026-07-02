@@ -1,0 +1,10 @@
+/build/
+/dist/
+*.spec
+*.gguf
+*.pdf
+/Diagnostic_Reports/
+/reports/
+__pycache__/
+.idea/
+.venv/
