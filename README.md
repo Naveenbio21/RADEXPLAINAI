@@ -19,6 +19,8 @@ RadExplainAI is an offline-first, privacy-focused diagnostic platform designed t
 ## ⚠️ Medical Disclaimer
 **This software is intended for research, educational, and assistive purposes only.** RadExplainAI does not provide definitive medical diagnoses and should never replace the professional judgment, evaluation, or diagnostic verification of a qualified healthcare professional.
 
+Developed by Naveenkumar C. | Final Year Biomedical Engineering Student Optimized for the StartupTN & TANSEED Ecosystem
+
 ## ⚙️ Setup & Installation
 
 1. **Clone the Repository:**
